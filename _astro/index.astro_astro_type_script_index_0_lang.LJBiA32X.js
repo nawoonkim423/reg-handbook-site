@@ -1,0 +1,1 @@
+import{s as o,g as r}from"./store.LIREBa0H.js";document.querySelectorAll("[data-role]").forEach(e=>e.addEventListener("click",()=>o(e.dataset.role)));const t=r();t&&document.querySelector(`[data-resume="${CSS.escape(t)}"]`)?.removeAttribute("hidden");
